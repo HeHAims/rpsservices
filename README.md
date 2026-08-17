@@ -1,6 +1,6 @@
 # rpsservices
 
-Professional website for Rashcell Professional Services LLC, a multi-division service company offering RPS Home Services and RPS Cultivation Support across Nevada.
+Professional website for RPS Services, the public-facing DBA/brand for Rashcell Cleaning Services LLC. RPS stands for Rashcell Professional Support Services and presents two divisions: RPS Home Services and RPS Cultivation Support.
 
 ## Structure
 
@@ -25,7 +25,14 @@ http://localhost:8000
 
 This site is static and can be hosted with GitHub Pages, Netlify, Vercel, S3, or any static web host.
 
-Before publishing, replace the placeholder contact details in `index.html`:
+The intended domain is:
 
-- `info@example.com`
-- `+17020000000`
+```text
+rpssdivision.biz
+```
+
+Contact details currently configured in `index.html`:
+
+- Business discussions/contracts: `rashcellbusiness@gmail.com`
+- Services/scheduling: `rashcellcleaningservices@gmail.com`
+- Phone: `702-581-3438`
