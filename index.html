@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RPS Services is the public-facing brand of Rashcell Cleaning Services LLC, offering home services and cultivation support services across Nevada.">
-  <title>RPS Services | Rashcell Professional Support Services</title>
+  <meta name="description" content="RPS Home Cleaning Services provides professional residential, move-in, move-out, turnover, Airbnb, and property management cleaning throughout the Las Vegas area.">
+  <title>RPS Home Cleaning Services | Las Vegas Cleaning Services</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,8 @@
               900: '#03251a',
               850: '#053624',
               800: '#064e3b'
-            }
+            },
+            linen: '#fbf7ee'
           },
           fontFamily: {
             display: ['Cinzel', 'serif'],
@@ -43,8 +44,8 @@
   <style>
     body {
       font-family: Inter, sans-serif;
-      background: #021912;
-      color: #f8fafc;
+      background: #fbf7ee;
+      color: #0f172a;
     }
 
     .gold-gradient-text {
@@ -55,15 +56,8 @@
 
     .hero-bg {
       background:
-        radial-gradient(circle at top right, rgba(250, 204, 21, .25), transparent 30rem),
-        radial-gradient(circle at top left, rgba(16, 185, 129, .14), transparent 28rem),
-        linear-gradient(145deg, #021912 0%, #03251a 48%, #04130e 100%);
-    }
-
-    .glass-card {
-      background: rgba(3, 37, 26, 0.76);
-      border: 1px solid rgba(250, 204, 21, 0.18);
-      backdrop-filter: blur(16px);
+        linear-gradient(rgba(2, 25, 18, .78), rgba(2, 25, 18, .84)),
+        linear-gradient(145deg, #021912 0%, #064e3b 52%, #04130e 100%);
     }
 
     .gold-line {
@@ -75,19 +69,19 @@
 <body class="selection:bg-gold-400 selection:text-forest-950">
   <header class="fixed inset-x-0 top-0 z-50 border-b border-gold-500/20 bg-forest-950/90 backdrop-blur-xl">
     <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-      <a href="#home" class="flex items-center gap-3" aria-label="RPS home">
+      <a href="#home" class="flex items-center gap-3" aria-label="RPS Home Cleaning Services home">
         <div class="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-tr from-gold-700 via-gold-400 to-gold-300 font-display text-xl font-black text-forest-950 shadow-gold">R</div>
         <div>
-          <div class="font-display text-lg font-extrabold tracking-wider gold-gradient-text">RPS Services</div>
-          <div class="text-[10px] uppercase tracking-[.28em] text-slate-400">Rashcell Professional Support</div>
+          <div class="font-display text-base font-extrabold tracking-wider gold-gradient-text sm:text-lg">RPS Home Cleaning</div>
+          <div class="text-[10px] uppercase tracking-[.24em] text-slate-400">Las Vegas Area</div>
         </div>
       </a>
 
       <nav class="hidden items-center gap-8 text-sm font-semibold text-slate-200 md:flex">
-        <a href="#divisions" class="transition hover:text-gold-300">Divisions</a>
-        <a href="#portfolio" class="transition hover:text-gold-300">Portfolio</a>
-        <a href="#standards" class="transition hover:text-gold-300">Standards</a>
-        <a href="#contact" class="rounded-full bg-gradient-to-r from-gold-600 to-gold-400 px-5 py-2.5 font-bold text-forest-950 shadow-gold transition hover:from-gold-400 hover:to-gold-300">Request Proposal</a>
+        <a href="#services" class="transition hover:text-gold-300">Services</a>
+        <a href="#property" class="transition hover:text-gold-300">Property Managers</a>
+        <a href="#why" class="transition hover:text-gold-300">Why RPS</a>
+        <a href="#contact" class="rounded-full bg-gradient-to-r from-gold-600 to-gold-400 px-5 py-2.5 font-bold text-forest-950 shadow-gold transition hover:from-gold-400 hover:to-gold-300">Request Quote</a>
       </nav>
 
       <button id="mobileMenuButton" class="text-2xl text-gold-300 md:hidden" aria-label="Open menu">
@@ -96,176 +90,193 @@
     </div>
 
     <nav id="mobileMenu" class="hidden border-t border-gold-500/20 bg-forest-900 px-5 py-5 md:hidden">
-      <a href="#divisions" class="block py-2 font-semibold text-slate-100">Divisions</a>
-      <a href="#portfolio" class="block py-2 font-semibold text-slate-100">Portfolio</a>
-      <a href="#standards" class="block py-2 font-semibold text-slate-100">Standards</a>
-      <a href="#contact" class="mt-3 inline-flex rounded-full bg-gold-400 px-5 py-2.5 font-bold text-forest-950">Request Proposal</a>
+      <a href="#services" class="block py-2 font-semibold text-slate-100">Services</a>
+      <a href="#property" class="block py-2 font-semibold text-slate-100">Property Managers</a>
+      <a href="#why" class="block py-2 font-semibold text-slate-100">Why RPS</a>
+      <a href="#contact" class="mt-3 inline-flex rounded-full bg-gold-400 px-5 py-2.5 font-bold text-forest-950">Request Quote</a>
     </nav>
   </header>
 
   <main>
-    <section id="home" class="hero-bg relative overflow-hidden pt-32">
-      <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 lg:grid-cols-[1fr_.88fr] lg:px-8 lg:pb-28">
+    <section id="home" class="hero-bg relative overflow-hidden pt-32 text-white">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 lg:grid-cols-[1fr_.82fr] lg:px-8 lg:pb-28">
         <div>
-          <p class="mb-5 font-display text-sm uppercase tracking-[.32em] text-gold-300">Built on Integrity. Driven by Excellence.</p>
-          <h1 class="font-display text-4xl font-extrabold leading-tight text-white sm:text-6xl lg:text-7xl">
-            RPS <span class="gold-gradient-text">Services</span>
+          <p class="mb-5 font-display text-sm uppercase tracking-[.32em] text-gold-300">Professional Cleaning. Reliable Service.</p>
+          <h1 class="font-display text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">
+            RPS Home <span class="gold-gradient-text">Cleaning Services</span>
           </h1>
           <p class="mt-4 font-display text-xl font-bold tracking-wide text-slate-100 sm:text-2xl">
-            Professional Support. Two Industries. One Standard of Excellence.
+            A Home Ready to Shine.
           </p>
           <p class="mt-7 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
-            RPS is the public-facing brand of Rashcell Cleaning Services LLC, delivering professional support services for homes, properties, commercial spaces, and cultivation facilities across Nevada.
+            Dependable, professional cleaning solutions for homeowners, renters, landlords, property managers, and short-term rental hosts throughout the Las Vegas area.
           </p>
           <div class="gold-line my-8 max-w-lg"></div>
           <div class="flex flex-col gap-4 sm:flex-row">
-            <a href="#home-services" class="rounded-full bg-gradient-to-r from-gold-600 to-gold-300 px-6 py-4 text-center text-sm font-bold leading-snug text-forest-950 shadow-gold transition hover:scale-[1.02] sm:px-7 sm:text-base">RPS Home Services - Explore Services</a>
-            <a href="#cultivation-support" class="rounded-full border border-gold-400/50 px-6 py-4 text-center text-sm font-bold leading-snug text-gold-200 transition hover:bg-gold-400/10 sm:px-7 sm:text-base">RPS Cultivation Support - Explore Services</a>
+            <a href="#contact" class="rounded-full bg-gradient-to-r from-gold-600 to-gold-300 px-6 py-4 text-center text-sm font-bold leading-snug text-forest-950 shadow-gold transition hover:scale-[1.02] sm:px-7 sm:text-base">Request a Quote</a>
+            <a href="#contact" class="rounded-full border border-gold-400/50 px-6 py-4 text-center text-sm font-bold leading-snug text-gold-200 transition hover:bg-gold-400/10 sm:px-7 sm:text-base">Book a Cleaning</a>
           </div>
         </div>
 
-        <div class="glass-card rounded-[2rem] p-4 shadow-2xl">
-          <img src="assets/rps-poster.png" alt="RPS Services company presentation poster" class="w-full rounded-[1.5rem] object-cover">
+        <div class="rounded-[2rem] border border-gold-400/20 bg-white/95 p-6 text-forest-950 shadow-2xl">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl bg-linen p-5">
+              <i class="fa-solid fa-house-circle-check mb-5 text-3xl text-forest-800"></i>
+              <h3 class="font-display text-xl font-bold">Homes</h3>
+              <p class="mt-2 text-sm text-slate-600">Routine, deep, move-in, and move-out cleaning.</p>
+            </div>
+            <div class="rounded-3xl bg-linen p-5">
+              <i class="fa-solid fa-key mb-5 text-3xl text-gold-700"></i>
+              <h3 class="font-display text-xl font-bold">Turnovers</h3>
+              <p class="mt-2 text-sm text-slate-600">Apartments, condos, rentals, and ready-to-show spaces.</p>
+            </div>
+            <div class="rounded-3xl bg-linen p-5">
+              <i class="fa-solid fa-calendar-check mb-5 text-3xl text-forest-800"></i>
+              <h3 class="font-display text-xl font-bold">Recurring</h3>
+              <p class="mt-2 text-sm text-slate-600">Reliable scheduling for homes and multiple properties.</p>
+            </div>
+            <div class="rounded-3xl bg-linen p-5">
+              <i class="fa-solid fa-spray-can-sparkles mb-5 text-3xl text-gold-700"></i>
+              <h3 class="font-display text-xl font-bold">Detail</h3>
+              <p class="mt-2 text-sm text-slate-600">Careful service with high-quality finishing touches.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="divisions" class="bg-slate-50 py-24 text-slate-900">
+    <section id="services" class="bg-linen py-24 text-slate-900">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto mb-14 max-w-3xl text-center">
-          <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Two focused divisions</p>
-          <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Professional solutions for distinct service needs.</h2>
+          <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Our Services</p>
+          <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Cleaning plans for homes, rentals, and properties.</h2>
           <p class="mt-5 text-lg text-slate-600">
-            RPS keeps home services and cultivation support clearly separated so each client receives the right message, team, and service plan under one established professional brand.
+            Our goal is simple: deliver consistent, high-quality cleaning with attention to detail and service our clients can depend on.
           </p>
         </div>
 
-        <div class="grid gap-8 lg:grid-cols-2">
-          <article id="home-services" class="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/70 sm:p-8">
-            <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-50 text-3xl text-emerald-700">
-              <i class="fa-solid fa-house-chimney-window"></i>
-            </div>
-            <h3 class="font-display text-3xl font-extrabold">RPS Home Services</h3>
-            <p class="mt-2 font-display text-lg italic text-gold-700">Cleaner Spaces. Healthier Living.</p>
-            <p class="mt-5 text-slate-600">
-              Bright, clean, welcoming, and professional support for homeowners, commercial clients, apartment communities, property managers, vacation rentals, and condo operations.
-            </p>
-            <ul class="mt-7 grid gap-3 text-slate-700 sm:grid-cols-2">
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Residential cleaning</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Commercial cleaning</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Property management & unit turnovers</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Deep cleaning</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Move-in/move-out</li>
-            </ul>
-            <a href="#contact" class="mt-8 inline-flex rounded-full bg-forest-900 px-6 py-3 font-bold text-white transition hover:bg-forest-800">Explore Home Services</a>
-          </article>
-
-          <article id="cultivation-support" class="rounded-[2rem] border border-emerald-900/10 bg-forest-900 p-6 text-white shadow-xl shadow-emerald-900/20 sm:p-8">
-            <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gold-400 text-3xl text-forest-950">
-              <i class="fa-solid fa-seedling"></i>
-            </div>
-            <h3 class="font-display text-3xl font-extrabold">RPS Cultivation Support</h3>
-            <p class="mt-2 font-display text-lg italic text-gold-300">Clean. Compliant. Cultivation Ready.</p>
-            <p class="mt-5 text-slate-200">
-              Professional, compliant, industrial, and premium support for Nevada cultivation operators that need dependable facility sanitation, harvest preparation, trimming, packaging, and operational readiness.
-            </p>
-            <ul class="mt-7 grid gap-3 text-slate-100 sm:grid-cols-2">
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Cannabis facility sanitation</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Cultivation room cleaning</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Harvest support</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Post-harvest support</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Trimming support</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Packaging support</li>
-              <li><i class="fa-solid fa-circle-check mr-2 text-gold-300"></i>Facility support services</li>
-            </ul>
-            <a href="#contact" class="mt-8 inline-flex rounded-full bg-gold-400 px-6 py-3 font-bold text-forest-950 transition hover:bg-gold-300">Explore Cultivation Support</a>
-          </article>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Residential Home Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Standard Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Deep Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Move-In & Move-Out Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Apartment & Condo Turnovers</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Property Management Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Airbnb & Short-Term Rental Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Ready-to-Show Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Post-Construction Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Luxury Home Cleaning</div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-200/70 sm:col-span-2 lg:col-span-2"><i class="fa-solid fa-circle-check mr-2 text-gold-600"></i>Customized Cleaning Plans</div>
         </div>
       </div>
     </section>
 
-    <section id="portfolio" class="bg-white py-24 text-slate-900">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="grid gap-12 lg:grid-cols-[.8fr_1.2fr] lg:items-center">
-          <div>
-            <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Capability portfolio</p>
-            <h2 class="mt-3 font-display text-4xl font-extrabold">Professional service. Proven results.</h2>
-            <p class="mt-5 text-lg text-slate-600">
-              RPS presents a polished, multi-division capability profile for clients who need reliable crews, clear communication, and service delivery that scales across homes, commercial spaces, properties, and cultivation facilities.
-            </p>
+    <section id="property" class="bg-white py-24 text-slate-900">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[.9fr_1.1fr] lg:items-center lg:px-8">
+        <div>
+          <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Property Management Services</p>
+          <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Reliable turnovers. Cleaner properties. Less stress.</h2>
+          <p class="mt-5 text-lg leading-8 text-slate-600">
+            RPS Home Cleaning Services works with property managers, landlords, real estate professionals, and investors who need dependable cleaning support for multiple properties.
+          </p>
+          <p class="mt-5 font-semibold text-forest-900">
+            Ask about recurring service and multi-unit pricing.
+          </p>
+          <a href="#contact" class="mt-8 inline-flex rounded-full bg-forest-900 px-7 py-4 font-bold text-white transition hover:bg-forest-800">Property Managers - Let's Partner</a>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div class="rounded-3xl border border-slate-200 bg-linen p-7">
+            <i class="fa-solid fa-building mb-5 text-3xl text-gold-700"></i>
+            <h3 class="font-bold">Multi-property support</h3>
+            <p class="mt-2 text-sm text-slate-600">Cleaning help for portfolios, apartments, condos, rentals, and investor-owned properties.</p>
           </div>
-          <div class="grid gap-5 sm:grid-cols-2">
-            <div class="rounded-3xl border border-slate-200 p-6">
-              <i class="fa-solid fa-handshake mb-5 text-3xl text-gold-600"></i>
-              <h3 class="font-bold">Reliable</h3>
-              <p class="mt-2 text-sm text-slate-600">Professional scheduling, communication, and follow-through.</p>
-            </div>
-            <div class="rounded-3xl border border-slate-200 p-6">
-              <i class="fa-solid fa-shield-halved mb-5 text-3xl text-gold-600"></i>
-              <h3 class="font-bold">Safety Aware</h3>
-              <p class="mt-2 text-sm text-slate-600">Service standards built for clean, careful, and compliant environments.</p>
-            </div>
-            <div class="rounded-3xl border border-slate-200 p-6">
-              <i class="fa-solid fa-people-group mb-5 text-3xl text-gold-600"></i>
-              <h3 class="font-bold">Scalable</h3>
-              <p class="mt-2 text-sm text-slate-600">Support for one-time projects, recurring service plans, and larger facilities.</p>
-            </div>
-            <div class="rounded-3xl border border-slate-200 p-6">
-              <i class="fa-solid fa-leaf mb-5 text-3xl text-gold-600"></i>
-              <h3 class="font-bold">Community Minded</h3>
-              <p class="mt-2 text-sm text-slate-600">Creating jobs and supporting a cleaner, greener Nevada.</p>
-            </div>
+          <div class="rounded-3xl border border-slate-200 bg-linen p-7">
+            <i class="fa-solid fa-clock mb-5 text-3xl text-gold-700"></i>
+            <h3 class="font-bold">Turnover readiness</h3>
+            <p class="mt-2 text-sm text-slate-600">Practical support for move-outs, move-ins, showings, and short-term rental resets.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-linen p-7">
+            <i class="fa-solid fa-clipboard-check mb-5 text-3xl text-gold-700"></i>
+            <h3 class="font-bold">Consistent process</h3>
+            <p class="mt-2 text-sm text-slate-600">Clear communication and repeatable cleaning standards for recurring needs.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-linen p-7">
+            <i class="fa-solid fa-handshake mb-5 text-3xl text-gold-700"></i>
+            <h3 class="font-bold">Reliable partnership</h3>
+            <p class="mt-2 text-sm text-slate-600">Dependable service for professionals who need properties ready without extra stress.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="standards" class="bg-forest-950 py-24">
+    <section id="why" class="bg-forest-950 py-24 text-white">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto mb-12 max-w-3xl text-center">
+          <p class="font-display text-sm uppercase tracking-[.28em] text-gold-300">Why Choose RPS?</p>
+          <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Professional. Dependable. Detail-Oriented. Locally Focused.</h2>
+          <p class="mt-5 text-lg leading-8 text-slate-300">
+            We understand that we are not simply cleaning a property. We are preparing a space for the people who live there, move into it, rent it, show it, or call it home.
+          </p>
+        </div>
+
         <div class="grid gap-8 md:grid-cols-3">
-          <div class="glass-card rounded-3xl p-7">
+          <div class="rounded-3xl border border-gold-500/20 bg-white/5 p-7">
             <div class="text-4xl font-display font-extrabold gold-gradient-text">01</div>
-            <h3 class="mt-5 font-display text-2xl font-bold">Integrity</h3>
-            <p class="mt-3 text-slate-300">Respectful service, clear expectations, and honest communication from first contact to completion.</p>
+            <h3 class="mt-5 font-display text-2xl font-bold">Reliable Service</h3>
+            <p class="mt-3 text-slate-300">Dependable scheduling, clear communication, and professional follow-through.</p>
           </div>
-          <div class="glass-card rounded-3xl p-7">
+          <div class="rounded-3xl border border-gold-500/20 bg-white/5 p-7">
             <div class="text-4xl font-display font-extrabold gold-gradient-text">02</div>
-            <h3 class="mt-5 font-display text-2xl font-bold">Excellence</h3>
-            <p class="mt-3 text-slate-300">A polished standard for client-facing service, presentation, and capability delivery.</p>
+            <h3 class="mt-5 font-display text-2xl font-bold">Attention to Detail</h3>
+            <p class="mt-3 text-slate-300">Cleaning plans shaped around the property, the timeline, and the standard required.</p>
           </div>
-          <div class="glass-card rounded-3xl p-7">
+          <div class="rounded-3xl border border-gold-500/20 bg-white/5 p-7">
             <div class="text-4xl font-display font-extrabold gold-gradient-text">03</div>
-            <h3 class="mt-5 font-display text-2xl font-bold">Results</h3>
-            <p class="mt-3 text-slate-300">Practical service solutions that help homes, properties, and cultivation facilities stay ready.</p>
+            <h3 class="mt-5 font-display text-2xl font-bold">Local Focus</h3>
+            <p class="mt-3 text-slate-300">A Las Vegas area cleaning company built to support homes, rentals, and property professionals.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="bg-slate-50 py-24 text-slate-900">
+    <section id="story" class="bg-white py-24 text-slate-900">
+      <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Our Story</p>
+        <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Built from hands-on cleaning experience.</h2>
+        <p class="mt-6 text-lg leading-8 text-slate-600">
+          RPS was built from hands-on cleaning experience and a commitment to creating a professional service company clients can trust. What began with residential and rental-property cleaning grew into a vision for dependable, professional support services throughout Nevada.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-linen py-24 text-slate-900">
       <div class="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-        <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Start the conversation</p>
-        <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Request a proposal from RPS.</h2>
+        <p class="font-display text-sm uppercase tracking-[.28em] text-gold-700">Ready for a Cleaner Space?</p>
+        <h2 class="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Request a quote or book a cleaning.</h2>
         <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-600">
-          Share your location, service needs, timeline, and whether you need home services or cultivation support. RPS Services can then recommend the right next step.
+          Whether you need a one-time deep clean, routine home cleaning, a move-out service, or dependable turnover support for multiple properties, RPS Home Cleaning Services is ready to help.
         </p>
         <div class="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
-          <a href="mailto:rashcellbusiness@gmail.com?subject=RPS%20Business%20Discussion" class="rounded-full bg-forest-900 px-7 py-4 font-bold text-white transition hover:bg-forest-800">
-            Business & Contracts
+          <a href="mailto:rashcellcleaningservices@gmail.com?subject=RPS%20Cleaning%20Service%20Request" class="rounded-full bg-forest-900 px-7 py-4 font-bold text-white transition hover:bg-forest-800">
+            Request a Quote
           </a>
-          <a href="mailto:rashcellcleaningservices@gmail.com?subject=RPS%20Service%20Scheduling" class="rounded-full border border-forest-900 px-7 py-4 font-bold text-forest-900 transition hover:bg-white">
-            Services & Scheduling
+          <a href="mailto:rashcellcleaningservices@gmail.com?subject=Book%20a%20Cleaning%20with%20RPS" class="rounded-full border border-forest-900 px-7 py-4 font-bold text-forest-900 transition hover:bg-white">
+            Book a Cleaning
+          </a>
+          <a href="mailto:rashcellbusiness@gmail.com?subject=RPS%20Property%20Management%20Partnership" class="rounded-full border border-gold-600 px-7 py-4 font-bold text-gold-700 transition hover:bg-white">
+            Property Managers
           </a>
         </div>
         <div class="mt-7 rounded-3xl border border-slate-200 bg-white p-6 text-left shadow-lg">
           <div class="grid gap-5 md:grid-cols-3">
             <div>
-              <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Business discussions</div>
-              <a class="mt-2 block break-all font-semibold text-forest-900" href="mailto:rashcellbusiness@gmail.com">rashcellbusiness@gmail.com</a>
-            </div>
-            <div>
               <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Services & scheduling</div>
               <a class="mt-2 block break-all font-semibold text-forest-900" href="mailto:rashcellcleaningservices@gmail.com">rashcellcleaningservices@gmail.com</a>
+            </div>
+            <div>
+              <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Business & property managers</div>
+              <a class="mt-2 block break-all font-semibold text-forest-900" href="mailto:rashcellbusiness@gmail.com">rashcellbusiness@gmail.com</a>
             </div>
             <div>
               <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Phone</div>
@@ -276,10 +287,19 @@
         <form id="quoteForm" class="mt-7 rounded-3xl border border-slate-200 bg-white p-6 text-left shadow-lg">
           <div class="grid gap-5 md:grid-cols-2">
             <label class="block">
-              <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Service division</span>
-              <select id="serviceDivision" class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-gold-500" required>
-                <option value="RPS Home Services">RPS Home Services</option>
-                <option value="RPS Cultivation Support">RPS Cultivation Support</option>
+              <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Service needed</span>
+              <select id="serviceType" class="mt-2 w-full rounded-2xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-gold-500" required>
+                <option value="Residential Home Cleaning">Residential Home Cleaning</option>
+                <option value="Standard Cleaning">Standard Cleaning</option>
+                <option value="Deep Cleaning">Deep Cleaning</option>
+                <option value="Move-In & Move-Out Cleaning">Move-In & Move-Out Cleaning</option>
+                <option value="Apartment & Condo Turnovers">Apartment & Condo Turnovers</option>
+                <option value="Property Management Cleaning">Property Management Cleaning</option>
+                <option value="Airbnb & Short-Term Rental Cleaning">Airbnb & Short-Term Rental Cleaning</option>
+                <option value="Ready-to-Show Cleaning">Ready-to-Show Cleaning</option>
+                <option value="Post-Construction Cleaning">Post-Construction Cleaning</option>
+                <option value="Luxury Home Cleaning">Luxury Home Cleaning</option>
+                <option value="Customized Cleaning Plan">Customized Cleaning Plan</option>
               </select>
             </label>
             <label class="block">
@@ -297,7 +317,7 @@
           </div>
           <label class="mt-5 block">
             <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Request details</span>
-            <textarea id="requestDetails" class="mt-2 min-h-32 w-full rounded-2xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-gold-500" placeholder="Location, service needs, timeline, and any important details"></textarea>
+            <textarea id="requestDetails" class="mt-2 min-h-32 w-full rounded-2xl border border-slate-200 px-4 py-3 text-slate-900 outline-none focus:border-gold-500" placeholder="Location, service needs, timeline, property type, and any important details"></textarea>
           </label>
           <button class="mt-5 w-full rounded-full bg-gradient-to-r from-gold-600 to-gold-300 px-7 py-4 font-bold text-forest-950 shadow-gold transition hover:scale-[1.01] sm:w-auto" type="submit">
             Send Request
@@ -310,10 +330,10 @@
   <footer class="border-t border-gold-500/20 bg-forest-950 py-10">
     <div class="mx-auto flex max-w-7xl flex-col gap-5 px-4 text-sm text-slate-400 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
       <div>
-        <div class="font-display text-lg font-extrabold gold-gradient-text">RPS Services</div>
-        <div>Rashcell Professional Support Services, public-facing brand/DBA of Rashcell Cleaning Services LLC.</div>
+        <div class="font-display text-lg font-extrabold gold-gradient-text">RPS Home Cleaning Services</div>
+        <div>A division of RPS Services LLC.</div>
       </div>
-      <div>&copy; 2026 Rashcell Cleaning Services LLC. All rights reserved.</div>
+      <div>&copy; 2026 RPS Services LLC. All rights reserved.</div>
     </div>
   </footer>
 
@@ -334,17 +354,17 @@
     quoteForm?.addEventListener('submit', (event) => {
       event.preventDefault();
 
-      const division = document.getElementById('serviceDivision').value;
+      const serviceType = document.getElementById('serviceType').value;
       const name = document.getElementById('customerName').value.trim();
       const email = document.getElementById('customerEmail').value.trim();
       const phone = document.getElementById('customerPhone').value.trim();
       const details = document.getElementById('requestDetails').value.trim();
-      const recipient = division === 'RPS Cultivation Support'
+      const recipient = serviceType.includes('Property Management')
         ? 'rashcellbusiness@gmail.com'
         : 'rashcellcleaningservices@gmail.com';
-      const subject = encodeURIComponent(`${division} quote request`);
+      const subject = encodeURIComponent(`${serviceType} request`);
       const body = encodeURIComponent(
-        `Service division: ${division}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nRequest details:\n${details}`
+        `Service needed: ${serviceType}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nRequest details:\n${details}`
       );
 
       window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;

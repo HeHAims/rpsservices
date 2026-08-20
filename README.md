@@ -1,11 +1,11 @@
 # rpsservices
 
-Professional website for RPS Services, the public-facing DBA/brand for Rashcell Cleaning Services LLC. RPS stands for Rashcell Professional Support Services and presents two divisions: RPS Home Services and RPS Cultivation Support.
+Professional website for RPS Home Cleaning Services, a Las Vegas area cleaning service for homeowners, renters, landlords, property managers, and short-term rental hosts.
 
 ## Structure
 
 - `index.html` - static landing page
-- `assets/rps-poster.png` - company presentation poster used in the hero section
+- `assets/rps-poster.png` - original company presentation poster retained as a project asset
 
 ## Local Preview
 
@@ -33,6 +33,6 @@ rpssdivision.biz
 
 Contact details currently configured in `index.html`:
 
-- Business discussions/contracts: `rashcellbusiness@gmail.com`
+- Business/property management: `rashcellbusiness@gmail.com`
 - Services/scheduling: `rashcellcleaningservices@gmail.com`
 - Phone: `702-581-3438`
